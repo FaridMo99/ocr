@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: ocr-apps
+data:
+  ENV: "production"
+  PORT: "8080"
+  NODEJS_SERVICE_URL: "http://server-svc"
+  FRONTEND_URL: "http://frontend-svc"
+  OCR_SERVICE_URL: "http://backend-svc"

@@ -1,0 +1,11 @@
+apps/server/node_modules
+apps/server/.env
+
+apps/frontend/node_modules
+
+apps/backend/.env
+apps/backend/main
+
+infrastructure/kubernetes/secrets.yaml
+
+zstructure.txt
