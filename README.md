@@ -54,13 +54,6 @@ A high-performance image processing API built with **Gin**. This service perform
 * **OCR Engine**: Uses Tesseract to convert images into readable text.
 * **Service-to-Service Auth**: Validates incoming JWTs issued by the Node.js API to ensure only trusted services can trigger OCR tasks.
 
-## CI/CD (Github Actions)
-
-1. **Linting & Testing**: Runs to ensure code quality.
-2. **Build**: Builds Docker images for the Frontend, Node API, and Go API.
-3. **Push**: Pushes images to **Amazon ECR**.
-4. **Deploy**: Updates Kubernetes manifests via `kubectl` to trigger rolling updates.
-
 ## AWS Infrastructure
 
 Infrastructure is provisioned through Terraform as IaC.
